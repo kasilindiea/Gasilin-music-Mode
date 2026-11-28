@@ -1,0 +1,25 @@
+{
+  "tracks": [
+    {
+      "id": "gasilin-first-demonstration",
+      "title": {
+        "zh": "在这里填写曲名",
+        "en": "Your track title"
+      },
+      "description": {
+        "zh": "在这里填写试听介绍",
+        "en": "Your listening notes"
+      },
+      "sources": [
+        {
+          "src": "./audio/gasilin-demo.mp3",
+          "type": "audio/mpeg"
+        },
+        {
+          "src": "./audio/gasilin-demo.wav",
+          "type": "audio/wav"
+        }
+      ]
+    }
+  ]
+}

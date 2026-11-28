@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111b1c">
+  <meta name="description" content="Gasilin — a pentatonic scale in 17-EDO, designed and named by Kasilindiea. An exploration of imbalance, sadness, and sudden, unexplained loss.">
+  <meta property="og:title" content="Gasilin — Kasilindiea">
+  <meta property="og:description" content="Five tones in seventeen. A scale shaped around imbalance and a sudden sense of loss.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./style.css">
+  <title>Gasilin — Kasilindiea</title>
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="skip">跳到正文</a>
+  <header class="site-header wrap">
+    <a class="wordmark" href="#" aria-label="Gasilin"><span class="brand-mark" aria-hidden="true">G.</span><span>GASILIN</span></a>
+    <nav aria-label="主要导航" data-i18n-aria="navLabel">
+      <a href="#idea" data-i18n="navIdea">创作意图</a>
+      <a href="#structure" data-i18n="navStructure">调式结构</a>
+      <a href="#listen" data-i18n="navListen">试听</a>
+    </nav>
+    <div class="languages" role="group" aria-label="语言 / Language">
+      <button type="button" data-lang="zh" aria-pressed="true">中</button>
+      <span aria-hidden="true">/</span>
+      <button type="button" data-lang="en" aria-pressed="false">EN</button>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero wrap" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow">A PENTATONIC SCALE IN 17-EDO</p>
+        <h1 id="hero-title">Gasilin<span class="title-dot">.</span></h1>
+        <p class="hero-line" data-i18n="heroLine">突然而至，<br><em>无由的失落。</em></p>
+        <p class="hero-description" data-i18n="heroDescription">从十七等分的八度中，选出五个音。以不均匀的间距，寻找失衡与伤心的表达。</p>
+        <div class="hero-actions"><a class="button" href="#structure" data-i18n="explore">探索调式</a><a class="quiet-link" href="#listen" data-i18n="listenLink">关于试听</a></div>
+        <p class="byline"><span data-i18n="createdBy">设计与命名</span><span>Kasilindiea</span></p>
+      </div>
+      <figure class="hero-figure">
+        <svg class="orbit" viewBox="0 0 520 520" role="img" aria-labelledby="orbit-title orbit-description">
+          <title id="orbit-title">Gasilin：十七等分中的五个音</title>
+          <desc id="orbit-description">圆周十七个位置中，相对主音的第零、二、四、八和十一步被选中。顺时针相邻间隔为二、二、四、三、六步。</desc>
+          <circle cx="260" cy="260" r="223" class="orbit-outer"/>
+          <circle cx="260" cy="260" r="184" class="orbit-circle"/>
+          <circle cx="260" cy="260" r="112" class="orbit-inner"/>
+          <g id="orbit-geometry"></g>
+          <text x="260" y="260" class="orbit-number" text-anchor="middle">17</text>
+          <text x="260" y="294" class="orbit-caption" text-anchor="middle">EQUAL DIVISIONS</text>
+          <text x="260" y="318" class="orbit-caption" text-anchor="middle">5 SELECTED TONES</text>
+        </svg>
+        <figcaption><span class="legend-line" aria-hidden="true"></span><span data-i18n="orbitCaption">五个音，十七等分，一个八度。</span></figcaption>
+      </figure>
+    </section>
+    <section class="idea-band" id="idea" aria-labelledby="idea-title">
+      <div class="wrap idea-inner">
+        <div><p class="eyebrow" data-i18n="ideaLabel">创作意图</p><h2 id="idea-title" data-i18n="ideaTitle">让失衡，<br>成为一种表达。</h2></div>
+        <div class="idea-prose"><p data-i18n="ideaBody">Gasilin 的创作起点，是一种突兀、没有明确缘由的失落。Kasilindiea 选择这五个音，希望在音乐中留下不安、伤心，以及尚未安定下来的感觉。</p><p class="subtle" data-i18n="ideaNote">这是一种创作意图。实际听感，也取决于旋律、节奏、音色与和声的安排。</p></div>
+      </div>
+    </section>
+    <section class="structure wrap" id="structure" aria-labelledby="structure-title">
+      <div class="section-heading"><div><p class="eyebrow">THE SHAPE OF THE SCALE</p><h2 id="structure-title" data-i18n="structureTitle">五个音的距离</h2></div><p data-i18n="structureIntro">一个八度等分为 17 步。以主音为起点，听见五个音之间不同的距离。</p></div>
+      <div class="scale-diagram" aria-label="一个八度内的音高位置" data-i18n-aria="diagramLabel">
+        <div class="degree-readout"><span id="selected-label">主音 · 03 号</span><span id="tone-status" role="status" aria-live="polite">竖琴 · 点击圆点试听</span></div>
+        <div class="scale-axis" id="scale-axis"></div>
+        <div class="axis-key"><span data-i18n="tonicStart">主音 · 第 0 步</span><span data-i18n="octaveEnd">高八度 · 第 17 步</span></div>
+        <p class="diagram-hint" data-i18n="diagramHint">点击圆点，听见五个音的差别。也可以用 Tab 选中，再按回车试听。</p>
+      </div>
+      <div class="structure-details">
+        <div class="interval-description"><p class="eyebrow" data-i18n="gapLabel">相邻间隔 / 17-EDO 步数</p><p class="gap-pattern">2 <span>·</span> 2 <span>·</span> 4 <span>·</span> 3 <span>·</span> 6</p><p data-i18n="gapDescription">最后的 6 步，连接第五个音与高八度主音。不同的间距，使这五个音呈现出不均匀的分布。</p><div class="relative-set"><span data-i18n="relativeLabel">相对主音的位置</span><code>{0, 2, 4, 8, 11} / 17</code></div></div>
+        <div class="table-wrap"><table><caption data-i18n="tableCaption">参考调音</caption><thead><tr><th scope="col" data-i18n="noteHeader">原选号</th><th scope="col" data-i18n="stepHeader">步数</th></tr></thead><tbody id="tone-table"></tbody></table><p class="table-note" data-i18n="tuningNote">03 号为主音；步数表示每个音相对主音的位置。</p></div>
+      </div>
+    </section>
+    <section class="listening wrap" id="listen" aria-labelledby="listen-title">
+      <div class="section-heading"><div><p class="eyebrow">LISTENING ROOM</p><h2 id="listen-title" data-i18n="listenTitle">留一处，给声音</h2></div><p data-i18n="listenIntro">用音乐，进一步呈现 Gasilin 的情绪。</p></div>
+      <div id="tracks" class="tracks">
+        <div class="empty-track"><div class="record-mark" aria-hidden="true"><div></div></div><div class="empty-track-copy"><p class="eyebrow" data-i18n="comingSoon">COMING SOON / 即将发布</p><h3 data-i18n="musicPending">示范音乐准备中</h3><p data-i18n="musicPlaceholder">作品完成后，你可以在这里直接试听。</p></div><div class="format-pills" aria-label="支持的音频格式"><span>MP3</span><span>WAV</span></div></div>
+      </div>
+      <p class="listening-rights" data-i18n="musicRights">示范音乐计划仅供试听。商用须事先取得作者许可。</p>
+    </section>
+    <section class="credits wrap" aria-labelledby="credit-title"><div><p class="eyebrow" data-i18n="creditLabel">作者</p><h2 id="credit-title">Kasilindiea</h2><a class="author-email" href="mailto:kasilindiea@gmail.com">kasilindiea@gmail.com</a><p data-i18n="creditBody">Gasilin 的选音、主音设定与名称由 Kasilindiea 确定。</p></div><div class="credit-note"><p data-i18n="permissionNote">文字与调音文件的开放许可尚未指定。</p></div></section>
+  </main>
+  <audio id="tone-player" preload="none" hidden></audio>
+  <footer class="site-footer wrap"><a class="footer-brand" href="#">Gasilin.</a><p>17-EDO · {0, 2, 4, 8, 11}</p><a href="#main" data-i18n="backTop">回到顶部</a></footer>
+</body>
+</html>
